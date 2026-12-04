@@ -7,7 +7,9 @@ extends Node2D
 @onready var configuracao: Panel = $Hud/Configuração
 var cutscene_player: VideoStreamPlayer
 var cutscene_camada: CanvasLayer
+var aviso_camada: CanvasLayer
 var iniciando := false
+const AVISO_DURACAO := 7.0
 
 #================================================
 #BOTÃO DE INICIAR
@@ -18,6 +20,51 @@ func _on_jogar_pressed() -> void:
 		return
 	iniciando = true
 	botoes_principais.visible = false
+	_mostrar_aviso()
+
+# tela de aviso de conteudo sensivel, some sozinha e inicia a cutscene
+func _mostrar_aviso() -> void:
+	var camada := CanvasLayer.new()
+	camada.layer = 100
+	add_child(camada)
+	aviso_camada = camada
+
+	var fundo := ColorRect.new()
+	fundo.color = Color(0, 0, 0)
+	camada.add_child(fundo)
+	fundo.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+
+	var texto := Label.new()
+	texto.text = "AVISO DE CONTEÚDO SENSÍVEL\n\nEste jogo pode abordar conteúdo sensível.\nAlgumas memórias podem ser difíceis de atravessar.\n\nSe em algum momento você se sentir mal,\npause, respire e procure alguém em quem confie.\n\nPedir ajuda também é um caminho de volta pra casa."
+	texto.add_theme_font_size_override("font_size", 22)
+	texto.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	texto.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+	texto.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	camada.add_child(texto)
+	texto.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+
+	# fade in: menu esmaece pra preto e o texto surge junto
+	fundo.modulate.a = 0.0
+	texto.modulate.a = 0.0
+	var fade_in := create_tween().set_parallel()
+	fade_in.set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)
+	fade_in.tween_property(fundo, "modulate:a", 1.0, 0.9)
+	fade_in.tween_property(texto, "modulate:a", 1.0, 0.9)
+
+	await get_tree().create_timer(AVISO_DURACAO).timeout
+
+	# fade out: texto some, preto fica ate a cutscene nascer
+	var fade_out := create_tween()
+	fade_out.set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)
+	fade_out.tween_property(texto, "modulate:a", 0.0, 0.7)
+	await fade_out.finished
+	await get_tree().create_timer(0.3).timeout
+
+	camada.queue_free()
+	aviso_camada = null
+	_iniciar_cutscene()
+
+func _iniciar_cutscene() -> void:
 	$Hud.get_node("Bimini,AviSnowNoWay(withAviSnow)[ncsRelease]").stop()
 	cutscene_player = VideoStreamPlayer.new()
 	cutscene_player.name = "CutsceneInicial"
