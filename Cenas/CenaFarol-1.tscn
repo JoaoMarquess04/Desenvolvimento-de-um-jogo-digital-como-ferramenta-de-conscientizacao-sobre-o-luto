@@ -387,7 +387,7 @@ size = Vector2(28, 53)
 
 [sub_resource type="Curve2D" id="Curve2D_8apjj"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, -1, -1, 0, 0, 0, 0, -550, 1)
+"points": PackedVector2Array(0, 0, 0, 0, -550, 1, 0, 0, 0, 0, -1, -1)
 }
 point_count = 2
 
@@ -660,7 +660,7 @@ theme_override_constants/line_spacing = 0
 theme_override_constants/shadow_offset_x = 1
 theme_override_constants/shadow_outline_size = 1
 theme_override_font_sizes/font_size = 11
-text = "As vezes obstáculos aparecem em nossa jornada... Pressione \"space bar\" para pular"
+text = "Às vezes obstáculos aparecem em nossa jornada... Pressione \"space bar\" para pular"
 autowrap_mode = 2
 
 [node name="TextureRectControle" type="TextureRect" parent="Placa2" unique_id=2129924451]
@@ -680,7 +680,7 @@ theme_override_constants/line_spacing = 0
 theme_override_constants/shadow_offset_x = 1
 theme_override_constants/shadow_outline_size = 1
 theme_override_font_sizes/font_size = 11
-text = "As vezes obstáculos aparecem em nossa jornada... Pressione \"A\" para pular"
+text = "Às vezes obstáculos aparecem em nossa jornada... Pressione \"A\" para pular"
 autowrap_mode = 2
 
 [node name="Placa3" type="Sprite2D" parent="." unique_id=1580870914]
@@ -720,7 +720,7 @@ theme_override_constants/line_spacing = 0
 theme_override_constants/shadow_offset_x = 1
 theme_override_constants/shadow_outline_size = 1
 theme_override_font_sizes/font_size = 11
-text = "Haverão obstáculos maiores a frente... use \"E\" para um impulso extra"
+text = "Haverá obstáculos maiores à frente... use \"E\" para um impulso extra"
 autowrap_mode = 2
 
 [node name="TextureRectControle" type="TextureRect" parent="Placa3" unique_id=237349060]
@@ -740,7 +740,7 @@ theme_override_constants/line_spacing = 0
 theme_override_constants/shadow_offset_x = 1
 theme_override_constants/shadow_outline_size = 1
 theme_override_font_sizes/font_size = 11
-text = "Haverão obstáculos maiores a frente... use \"X\" para um impulso extra"
+text = "Haverá obstáculos maiores à frente... use \"X\" para um impulso extra"
 autowrap_mode = 2
 
 [node name="Placa5" type="Sprite2D" parent="." unique_id=700766370]
@@ -765,7 +765,7 @@ text = "Press \"F\""
 
 [node name="TextureRect" type="TextureRect" parent="Placa5" unique_id=719032386]
 offset_left = -82.0
-offset_top = -97.0
+offset_top = -112.0
 offset_right = 113.0
 offset_bottom = -15.0
 texture = ExtResource("45_caixa")
@@ -785,7 +785,7 @@ autowrap_mode = 2
 
 [node name="TextureRectControle" type="TextureRect" parent="Placa5" unique_id=1408076274]
 offset_left = -82.0
-offset_top = -97.0
+offset_top = -112.0
 offset_right = 113.0
 offset_bottom = -15.0
 texture = ExtResource("45_caixa")
@@ -1114,7 +1114,7 @@ theme_override_constants/line_spacing = 0
 theme_override_constants/shadow_offset_x = 1
 theme_override_constants/shadow_outline_size = 1
 theme_override_font_sizes/font_size = 11
-text = "Cuidado com alguns obstacúlos, eles podem lhe causar dano..."
+text = "Cuidado com alguns obstáculos, eles podem lhe causar dano..."
 autowrap_mode = 2
 
 [node name="TextureRectControle" type="TextureRect" parent="Placa4" unique_id=1112998055]
@@ -1134,7 +1134,7 @@ theme_override_constants/line_spacing = 0
 theme_override_constants/shadow_offset_x = 1
 theme_override_constants/shadow_outline_size = 1
 theme_override_font_sizes/font_size = 11
-text = "Cuidado com alguns obstacúlos, eles podem lhe causar dano..."
+text = "Cuidado com alguns obstáculos, eles podem lhe causar dano..."
 autowrap_mode = 2
 
 [node name="PortaFechadaProvisoria" type="Sprite2D" parent="." unique_id=1417145237]

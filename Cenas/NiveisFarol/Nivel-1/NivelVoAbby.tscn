@@ -44,6 +44,7 @@
 [ext_resource type="Script" uid="uid://dwof2tyurc0o6" path="res://Cenas/fade_in.gd" id="99_fade_in"]
 [ext_resource type="Script" uid="uid://cr8rrsvwci31j" path="res://Cenas/scene_transition_2.gd" id="99_transition"]
 [ext_resource type="Script" path="res://porta_invisivel.gd" id="49_porta_invisivel"]
+[ext_resource type="Texture2D" uid="uid://bonak0tcoh8ci" path="res://sprites/NivelVoAbby-DEF/Sala/Janela.png" id="98_janela"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_biiyk"]
 texture = ExtResource("3_2s6q8")
@@ -226,9 +227,6 @@ sources/2 = SubResource("TileSetAtlasSource_2wb0r")
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_bhunq"]
 size = Vector2(20, 17)
 
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_xcytx"]
-load_path = "res://.godot/imported/Janela.png-f9843d2dd5e74fd882d6e8c7013c4006.ctex"
-
 [sub_resource type="SpriteFrames" id="SpriteFrames_xwglk"]
 animations = [{
 "frames": [{
@@ -350,7 +348,7 @@ position = Vector2(584, 608)
 scale = Vector2(0.5913515, 0.5913515)
 script = ExtResource("11_f4pxe")
 dialog_scale = Vector2(0.4, 0.4)
-texts = Array[String](["Qualquer coisa que ocorria você vinha até aqui...", "Pegava o que precisava...", "E dizia:", "\"Se tivesse uma ferramenta e tempo suficiente...", "“...dava para consertar qualquer coisa.”", "Mas existem coisas que ninguém consegue salvar."])
+texts = Array[String](["Qualquer coisa que ocorria você vinha até aqui...", "Pegava o que precisava...", "E dizia:", "\"Se tivesse uma ferramenta e tempo suficiente...", "\"...dava para consertar qualquer coisa.\"", "Mas existem coisas que ninguém consegue salvar."])
 
 [node name="Sprite2D" type="Sprite2D" parent="InteragirDialogo[DISPENSA]" unique_id=1518077180]
 texture_filter = 1
@@ -374,7 +372,7 @@ position = Vector2(352, 596.99994)
 scale = Vector2(0.5913515, 0.5913515)
 script = ExtResource("11_f4pxe")
 dialog_scale = Vector2(0.4, 0.4)
-texts = Array[String](["Uma das cartas que ele me mandava...", "\"Achei a foto que estava perdida no farol...\"", "\"A Katrina devia ter seus OITO anos na época dessa foto...", "\"Ou eram SETE?...\"", "\"De qualquer forma levarei a foto para você as CINCO.\"", "A letra dele ficava torta quando estava cansado.", "Eu reconheceria essas palavras em qualquer lugar.", "É estranho...", "...", "Um pedaço de papel conseguir pesar tanto."])
+texts = Array[String](["Uma das cartas que ele me mandava...", "\"Achei a foto que estava perdida no farol...\"", "\"A Katrina devia ter seus OITO anos na época dessa foto...", "\"Ou eram SETE?...\"", "\"De qualquer forma levarei a foto para você às CINCO.\"", "A letra dele ficava torta quando estava cansado.", "Eu reconheceria essas palavras em qualquer lugar.", "É estranho...", "...", "Um pedaço de papel conseguir pesar tanto."])
 
 [node name="Sprite2D" type="Sprite2D" parent="InteragirDialogo[CARTA]" unique_id=626972198]
 texture_filter = 1
@@ -467,7 +465,7 @@ position = Vector2(1048, 608)
 scale = Vector2(0.5913515, 0.5913515)
 script = ExtResource("11_f4pxe")
 dialog_scale = Vector2(0.4, 0.4)
-texts = Array[String](["Ele ligava esse rádio tão alto...", "A casa inteira vibrava junto.", "“Eu dizia que era barulho demais...", "Mas sem ele é muito pior.", "Tenho medo de esquecer a voz dele...", "...", "Tenho medo de lembrar...", "...", "Tenho medo dos dois."])
+texts = Array[String](["Ele ligava esse rádio tão alto...", "A casa inteira vibrava junto.", "\"Eu dizia que era barulho demais...", "Mas sem ele é muito pior.", "Tenho medo de esquecer a voz dele...", "...", "Tenho medo de lembrar...", "...", "Tenho medo dos dois."])
 
 [node name="Sprite2D" type="Sprite2D" parent="InteragirDialogo[POSRADIO]" unique_id=1496047171]
 texture_filter = 1
@@ -602,7 +600,7 @@ texture = ExtResource("37_e78ji")
 texture_filter = 1
 position = Vector2(959.0001, 590.00006)
 scale = Vector2(0.08352943, 0.08352943)
-texture = SubResource("CompressedTexture2D_xcytx")
+texture = ExtResource("98_janela")
 
 [node name="Moveis" type="Sprite2D" parent="." unique_id=780730916]
 texture_filter = 1
